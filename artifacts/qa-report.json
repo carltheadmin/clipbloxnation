@@ -1,0 +1,74 @@
+{
+  "checks": [
+    "Homepage, title, local fonts, and official logo load",
+    "Desktop navigation, active section indicator, and anchor offsets",
+    "All four tutorial chapters expose all 20 lessons",
+    "Tutorial search, empty state, and clear search",
+    "Lesson dialog, completion, Escape, scroll unlock, and reload persistence",
+    "Complete 20-lesson learning path end to end; final progress persists",
+    "Portfolio filters and honest empty creator-clip archive",
+    "FAQ expands and collapses with synchronized accessible state",
+    "Official destinations, safe external-link attributes, and Instagram channel removal",
+    "Hero Discord and Whop buttons open the correct destinations in new tabs",
+    "Mobile drawer, logo-home navigation, lesson progression, close, and Escape",
+    "No browser console errors or runtime exceptions"
+  ],
+  "widths": [
+    {
+      "width": 1440,
+      "pageWidth": 1440,
+      "viewport": 1440,
+      "clipped": []
+    },
+    {
+      "width": 1280,
+      "pageWidth": 1280,
+      "viewport": 1280,
+      "clipped": []
+    },
+    {
+      "width": 1024,
+      "pageWidth": 1024,
+      "viewport": 1024,
+      "clipped": []
+    },
+    {
+      "width": 900,
+      "pageWidth": 900,
+      "viewport": 900,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "pageWidth": 768,
+      "viewport": 768,
+      "clipped": []
+    },
+    {
+      "width": 640,
+      "pageWidth": 640,
+      "viewport": 640,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "pageWidth": 390,
+      "viewport": 390,
+      "clipped": []
+    },
+    {
+      "width": 360,
+      "pageWidth": 360,
+      "viewport": 360,
+      "clipped": []
+    },
+    {
+      "width": 320,
+      "pageWidth": 320,
+      "viewport": 320,
+      "clipped": []
+    }
+  ],
+  "overflows": [],
+  "errors": []
+}

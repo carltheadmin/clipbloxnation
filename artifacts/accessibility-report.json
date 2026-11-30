@@ -1,0 +1,38 @@
+[
+  {
+    "width": 1440,
+    "state": "page",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 1440,
+    "state": "lesson-dialog",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 390,
+    "state": "page",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 390,
+    "state": "lesson-dialog",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 390,
+    "state": "mobile-navigation",
+    "violations": [],
+    "incomplete": []
+  }
+]
