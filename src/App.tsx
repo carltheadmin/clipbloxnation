@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { About, Campaigns, Socials } from './components/Sections';
@@ -74,6 +75,7 @@ export default function App() {
         <FAQ />
       </main>
       <Footer />
+      <SpeedInsights />
     </>
   );
 }
